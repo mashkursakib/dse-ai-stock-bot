@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My account - DSE AI Stock Bot</title>
+<meta name="description" content="Your DSE AI Stock Bot account: subscription, digest settings, WhatsApp settings and holdings.">
+<style>
+:root{--bg:#f2f2f2;--card:#fff;--text:#2b2b2b;--muted:#6f6f6f;--line:#dcdcdc;--buy:#1a7f37;--sell:#c0392b;--hold:#666}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,Arial,Helvetica,sans-serif;line-height:1.5}
+.wrap{max-width:780px;margin:0 auto;padding:24px 16px 48px}
+header{margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0}
+.dateline{color:var(--muted);font-size:14px;margin:6px 0 0}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:20px}
+h2{font-size:20px;margin:0 0 4px}
+.secsub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.controls input{flex:1;min-width:180px}
+.controls select{flex:1;min-width:0}
+input,select,textarea{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--text);width:100%}
+.fbtn{border:1px solid var(--line);background:#fff;color:var(--text);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit}
+.fbtn.on{background:#3a3a3a;color:#fff;border-color:#3a3a3a}
+.counts{color:var(--muted);font-size:14px;margin:6px 0 4px}
+#list{list-style:none;margin:0;padding:0}
+.row{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--line);padding:12px 6px;cursor:pointer;font:inherit;color:inherit}
+.row:last-child{border-bottom:none}
+.row:hover{background:#f7f7f7}
+.row .l1{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.row .l1>span:last-child{margin-left:auto;text-align:right}
+.row .sym{font-weight:700}
+.row .nm{color:var(--muted);font-size:14px;margin-left:6px}
+.row .pr{font-weight:700;white-space:nowrap}
+.row .sc{color:var(--muted);font-size:14px;white-space:nowrap}
+.row .l2{display:flex;gap:8px;align-items:baseline;margin-top:2px}
+.pill{display:inline-block;padding:1px 10px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.pill.buy{background:#e6f4ea;color:var(--buy)}
+.pill.sell{background:#fdecea;color:var(--sell)}
+.pill.hold{background:#ececec;color:var(--hold)}
+.why{color:var(--muted);font-size:14px}
+.pg{display:flex;gap:10px;align-items:center;margin-top:14px}
+.pg .muted{flex:1;text-align:center}
+#detail .big{font-size:26px;font-weight:700}
+#detail .chg{color:var(--muted)}
+#detail canvas{width:100%;height:auto;aspect-ratio:4/1;display:block;margin:12px 0}
+.kv{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0}
+.kv b{font-size:20px}
+.kv span{display:block;color:var(--muted);font-size:13px}
+#detail ul{margin:8px 0;padding-left:20px}
+#detail li{margin-bottom:4px}
+.note{background:#f6f6f6;border:1px solid var(--line);border-radius:8px;padding:10px 12px;color:#555;font-size:14px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid .full{grid-column:1/-1}
+label{font-size:14px;color:var(--muted);display:block;margin-bottom:4px}
+.btn{background:#3a3a3a;color:#fff;border:none;border-radius:6px;padding:10px 16px;cursor:pointer;font:inherit}
+.btn.ghost{background:#fff;color:var(--text);border:1px solid var(--line)}
+.btn:disabled{opacity:.4;cursor:default}
+.hold{border-bottom:1px solid var(--line);padding:12px 2px}
+.hold .l1{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.hold .l2{display:flex;gap:8px;align-items:baseline;margin-top:2px;flex-wrap:wrap}
+.up{color:var(--buy)}
+.down{color:var(--sell)}
+.err{color:var(--sell);font-size:14px}
+.muted{color:var(--muted);font-size:14px}
+footer{color:var(--muted);font-size:13px;text-align:center;line-height:1.6}
+@media(max-width:560px){
+  .wrap{padding:16px 12px 40px}
+  h1{font-size:24px}
+  section{padding:16px 14px}
+  .controls input{flex:1 1 100%;min-width:0}
+  .fbtn{flex:1;padding:9px 8px;min-height:44px}
+  .controls .btn{flex:1}
+  input,select,textarea{padding:11px 12px}
+  .btn{min-height:44px}
+  .pg{flex-wrap:wrap}
+  .pg .btn{flex:1}
+  .pg .muted{flex-basis:100%;order:3}
+  #detail .big{font-size:22px}
+  .kv{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .grid{grid-template-columns:1fr}
+  .grid .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>DSE AI Stock Bot</h1>
+<p class="sub">Buy, Hold and Sell signals for the Dhaka Stock Exchange.</p>
+<p class="dateline"><a href="index.html" style="color:var(--muted)">Back to the main site</a></p>
+</header>
+
+<p class="err" id="err"></p>
+<p class="muted" id="msg"></p>
+
+<section id="accountSection">
+<h2>My account</h2>
+<p class="secsub">Your subscription and digest settings.</p>
+<p><b>Email:</b> <span id="meEmail">Loading...</span></p>
+<p><b>Subscription:</b> <span id="meStatus">Loading...</span></p>
+<p id="meTrialLine"><b>Trial:</b> <span id="meTrial">Loading...</span></p>
+</section>
+
+<section id="digestSection">
+<h2>Daily digest</h2>
+<p class="secsub">Two digests a day, Sun to Thu: a morning digest around 09:30 before the market opens, and a closing digest around 15:30 after the close, sent to your email and WhatsApp.</p>
+<div class="controls">
+<button class="btn" id="digestBtn">Email me today's digest now</button>
+</div>
+<p class="muted" id="digestMsg">You can send it once per hour.</p>
+</section>
+
+<section id="whatsappSection">
+<h2>WhatsApp settings</h2>
+<p class="secsub">Choose where the digest goes on WhatsApp.</p>
+<p class="note">The digest goes to WhatsApp only once the business number is set up. Until then, your digests arrive by email as normal.</p>
+<form id="waForm">
+<div class="grid">
+<div><label for="waNumber">Your WhatsApp number (with country code)</label><input id="waNumber" type="tel" placeholder="+880 1XXXXXXXXX" autocomplete="tel"></div>
+<div><label for="waOptIn">WhatsApp digest</label><label style="color:var(--text);font-size:16px"><input id="waOptIn" type="checkbox" style="width:auto"> Send the digest to my WhatsApp</label></div>
+<div class="full"><button class="btn" type="submit" id="waBtn">Save WhatsApp settings</button></div>
+</div>
+</form>
+<p class="muted" id="waMsg"></p>
+</section>
+
+<section id="paymentSection">
+<h2>Subscription and payment</h2>
+<p class="secsub">Payment is by bKash Send Money. No card details are collected here.</p>
+<p><b>Subscription:</b> <span id="payStatus">Loading...</span></p>
+<p id="payTrialLine"><b>Trial:</b> <span id="payTrial">Loading...</span></p>
+<div id="bkashBox" style="display:none">
+<p id="bkashLine">Send Money by bKash to <b id="bkashNumber"></b>. After you send the payment, submit the transaction ID below so it can be verified.</p>
+<form id="payForm">
+<div class="grid">
+<div><label for="trxId">bKash transaction ID</label><input id="trxId" type="text" required placeholder="e.g. 9HX7K2P4Q1"></div>
+<div><label for="payAmount">Amount (optional)</label><input id="payAmount" type="number" min="0" step="0.01" placeholder="e.g. 500"></div>
+<div class="full"><label for="payBkash">Your bKash number (optional)</label><input id="payBkash" type="tel" placeholder="e.g. 01XXXXXXXXX" autocomplete="tel"></div>
+<div class="full"><button class="btn" type="submit" id="payBtn">Submit payment</button></div>
+</div>
+</form>
+<p class="muted" id="payMsg"></p>
+</div>
+<p class="muted" id="bkashSoon" style="display:none">bKash payment details coming soon.</p>
+<h3 style="font-size:16px;margin:18px 0 6px">My payment submissions</h3>
+<div id="payList"><p class="muted">Loading...</p></div>
+</section>
+
+<section id="holdingsSection">
+<h2>My holdings</h2>
+<p class="secsub">Holdings saved to your account. Scores and signals use the latest close.</p>
+<form id="addForm">
+<div class="grid">
+<div><label for="addSym">Stock</label><select id="addSym"></select></div>
+<div><label for="addQty">Quantity</label><input id="addQty" type="number" min="1" step="1" placeholder="e.g. 500"></div>
+<div><label for="addBuy">Buy price (&#2547;)</label><input id="addBuy" type="number" min="0" step="0.01" placeholder="e.g. 245"></div>
+<div><label>&nbsp;</label><button class="btn" type="submit" id="addBtn">Add holding</button></div>
+</div>
+</form>
+<p class="muted" id="holdMsg"></p>
+<div id="holdingsList" style="margin-top:8px"><p class="muted">Loading...</p></div>
+</section>
+
+<section>
+<div class="controls">
+<button class="btn ghost" id="logoutBtn">Log out</button>
+<a class="btn ghost" href="index.html" style="text-decoration:none;display:inline-block;text-align:center">Back to the main site</a>
+</div>
+</section>
+
+<footer>
+<p>This is research, not investment advice. Prices can fall as well as rise, and past prices do not predict future returns.</p>
+</footer>
+</div>
+<script>
+"use strict";
+const API_BASE = "https://dse-ai-stock-bot-api.onrender.com"; // Deployed API base URL.
+const TOKEN_KEY = "dsebot_token";
+let editingId = null;
+let holdingsCache = [];
+
+function $(id){ return document.getElementById(id); }
+function showErr(msg){ $("err").textContent = msg || ""; }
+function showMsg(msg){ $("msg").textContent = msg || ""; }
+function friendlyError(err){
+  const m = (err && err.message) ? err.message : "";
+  if(!m){ return "Something went wrong. Please try again."; }
+  if(/network|failed to fetch/i.test(m)){ return "Could not reach the server. Check your connection and try again."; }
+  return m;
+}
+function fmt(n){
+  if(n === null || n === undefined || n === "" || isNaN(n)){ return "-"; }
+  const v = Number(n);
+  const s = v < 0 ? "-" : "";
+  return s + "৳" + Math.abs(v).toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+}
+function statusLabel(s){
+  if(!s){ return "Unknown"; }
+  const k = String(s).toLowerCase();
+  if(k === "trial"){ return "Trial"; }
+  if(k === "active"){ return "Active"; }
+  if(k === "expired"){ return "Expired"; }
+  return String(s);
+}
+function paymentStatusLabel(s){
+  const k = String(s || "").toLowerCase();
+  if(k === "pending"){ return "Pending verification"; }
+  if(k === "verified"){ return "Verified"; }
+  if(k === "rejected"){ return "Rejected"; }
+  return String(s || "Pending verification");
+}
+function signalPill(signal){
+  if(!signal){ return '<span class="muted">No signal yet</span>'; }
+  const k = String(signal).toLowerCase();
+  if(k === "buy" || k === "hold" || k === "sell"){
+    return '<span class="pill ' + k + '">' + signal + '</span>';
+  }
+  return '<span class="muted">' + signal + '</span>';
+}
+function gainLossHTML(h){
+  if(h.last_close === null || h.last_close === undefined || h.buy_price === null || h.buy_price === undefined){
+    return '<span class="muted">-</span>';
+  }
+  const gl = (Number(h.last_close) - Number(h.buy_price)) * Number(h.quantity);
+  const cls = gl >= 0 ? "up" : "down";
+  const sign = gl >= 0 ? "+" : "-";
+  return '<span class="' + cls + '">' + sign + fmt(Math.abs(gl)) + '</span>';
+}
+function holdingRow(h){
+  const score = (h.last_score === null || h.last_score === undefined) ? "-" : h.last_score;
+  const close = (h.last_close === null || h.last_close === undefined) ? "-" : fmt(h.last_close);
+  const buy = (h.buy_price === null || h.buy_price === undefined) ? "-" : fmt(h.buy_price);
+  let mid;
+  if(editingId === h.id){
+    mid = '<span>Qty <input id="editQty" type="number" min="1" step="1" value="' + h.quantity + '" style="width:90px;display:inline-block"> @ <input id="editBuy" type="number" min="0" step="0.01" value="' + h.buy_price + '" style="width:110px;display:inline-block"></span>'
+      + '<span><button class="btn" data-act="save" data-id="' + h.id + '" style="padding:4px 10px">Save</button> '
+      + '<button class="btn ghost" data-act="cancel" data-id="' + h.id + '" style="padding:4px 10px">Cancel</button></span>';
+  } else {
+    mid = '<span><b>' + h.symbol + '</b> &middot; ' + h.quantity + ' shares @ ' + buy + '</span>'
+      + '<span>' + close + ' now</span>';
+  }
+  const actions = (editingId === h.id) ? "" :
+    '<button class="btn ghost" data-act="edit" data-id="' + h.id + '" style="padding:4px 10px">Edit</button> '
+    + '<button class="btn ghost" data-act="delete" data-id="' + h.id + '" style="padding:4px 10px">Delete</button>';
+  return '<div class="hold"><div class="l1">' + mid + '</div>'
+    + '<div class="l2">' + signalPill(h.last_signal) + '<span class="muted">Score ' + score + '</span>'
+    + gainLossHTML(h) + actions + '</div></div>';
+}
+function renderHoldings(list){
+  holdingsCache = list || [];
+  const el = $("holdingsList");
+  if(!holdingsCache.length){
+    el.innerHTML = '<p class="muted">No holdings yet. Add one above.</p>';
+  } else {
+    el.innerHTML = holdingsCache.map(holdingRow).join("");
+  }
+  return el.innerHTML;
+}
+function renderPayments(list){
+  const el = $("payList");
+  const rows = list || [];
+  if(!rows.length){
+    el.innerHTML = '<p class="muted">No payment submissions yet.</p>';
+    return el.innerHTML;
+  }
+  el.innerHTML = rows.map(function(p){
+    const amt = (p.amount === null || p.amount === undefined || p.amount === "") ? "-" : fmt(p.amount);
+    const date = (p.submitted_at || "").slice(0, 10);
+    return '<div class="hold"><div class="l1"><span><b>' + p.trx_id + '</b></span><span>' + amt + '</span></div>'
+      + '<div class="l2"><span class="pill hold">' + paymentStatusLabel(p.status) + '</span>'
+      + (date ? '<span class="muted">' + date + '</span>' : '') + '</div></div>';
+  }).join("");
+  return el.innerHTML;
+}
+async function readError(res){
+  try{
+    const d = await res.json();
+    if(d && typeof d.detail === "string" && d.detail){ return d.detail; }
+  }catch(e){}
+  return "Request failed (" + res.status + "). Please try again.";
+}
+async function apiCall(path, opts){
+  opts = opts || {};
+  const headers = {"Content-Type": "application/json"};
+  if(opts.auth){
+    headers["Authorization"] = "Bearer " + localStorage.getItem(TOKEN_KEY);
+  }
+  const res = await fetch(API_BASE + path, {
+    method: opts.method || "GET",
+    headers: headers,
+    body: opts.body ? JSON.stringify(opts.body) : undefined
+  });
+  if(!res.ok){ throw new Error(await readError(res)); }
+  try{ return await res.json(); }catch(e){ return {}; }
+}
+function needLogin(err){
+  return err && /401|unauthori|log ?in|session/i.test(err.message || "");
+}
+function goLogin(){
+  try{ localStorage.removeItem(TOKEN_KEY); }catch(e){}
+  window.location.href = "login.html";
+}
+async function loadMe(){
+  const me = await apiCall("/api/me", {auth: true});
+  $("meEmail").textContent = me.email || "-";
+  const label = statusLabel(me.subscription_status);
+  $("meStatus").textContent = label;
+  $("payStatus").textContent = label;
+  const trial = (me.subscription_status && String(me.subscription_status).toLowerCase() === "trial");
+  const days = (me.trial_days_left === null || me.trial_days_left === undefined) ? null : me.trial_days_left;
+  const trialText = trial
+    ? ((days === null ? "Trial ends " + (me.trial_ends_at ? String(me.trial_ends_at).slice(0, 10) : "soon") : days + " day" + (days === 1 ? "" : "s") + " left"))
+    : "Not on trial";
+  $("meTrial").textContent = trialText;
+  $("payTrial").textContent = trialText;
+  $("meTrialLine").style.display = trial ? "block" : "none";
+  $("payTrialLine").style.display = trial ? "block" : "none";
+  if(me.whatsapp_number){ $("waNumber").value = me.whatsapp_number; }
+  $("waOptIn").checked = !!me.whatsapp_opt_in;
+  return me;
+}
+async function loadConfig(showPay){
+  const cfg = await apiCall("/api/config", {});
+  const num = (cfg && cfg.bkash_number) ? String(cfg.bkash_number) : "";
+  if(num && showPay){
+    $("bkashNumber").textContent = num;
+    $("bkashBox").style.display = "block";
+    $("bkashSoon").style.display = "none";
+  } else if(num){
+    $("bkashBox").style.display = "none";
+    $("bkashSoon").style.display = "none";
+  } else {
+    $("bkashBox").style.display = "none";
+    $("bkashSoon").style.display = "block";
+  }
+  return cfg;
+}
+async function loadPayments(){
+  const data = await apiCall("/api/payments/mine", {auth: true});
+  renderPayments(data.submissions || []);
+  return data;
+}
+async function loadSymbols(){
+  const data = await apiCall("/api/symbols", {});
+  const syms = (data && data.symbols) || [];
+  const sel = $("addSym");
+  sel.innerHTML = syms.map(function(s){ return '<option value="' + s + '">' + s + '</option>'; }).join("");
+  if(!syms.length){ sel.innerHTML = '<option value="">No symbols loaded</option>'; }
+  return syms;
+}
+async function loadHoldings(){
+  const data = await apiCall("/api/holdings", {auth: true});
+  renderHoldings(data.holdings || []);
+  return data;
+}
+async function addHolding(symbol, quantity, buyPrice){
+  return apiCall("/api/holdings", {method: "POST", auth: true, body: {symbol: symbol, quantity: quantity, buy_price: buyPrice}});
+}
+async function updateHolding(id, quantity, buyPrice){
+  return apiCall("/api/holdings/" + id, {method: "PUT", auth: true, body: {quantity: quantity, buy_price: buyPrice}});
+}
+async function deleteHolding(id){
+  return apiCall("/api/holdings/" + id, {method: "DELETE", auth: true});
+}
+async function saveWhatsApp(number, optIn){
+  return apiCall("/api/me", {method: "PATCH", auth: true, body: {whatsapp_number: number, whatsapp_opt_in: optIn}});
+}
+async function sendDigestNow(){
+  return apiCall("/api/digest/send-now", {method: "POST", auth: true});
+}
+async function submitPayment(trxId, amount, bkashNumber){
+  const body = {trx_id: trxId};
+  if(amount !== null && amount !== undefined && amount !== ""){ body.amount = Number(amount); }
+  if(bkashNumber){ body.bkash_number = bkashNumber; }
+  return apiCall("/api/payments/submit", {method: "POST", auth: true, body: body});
+}
+function boot(){
+  let token = null;
+  try{ token = localStorage.getItem(TOKEN_KEY); }catch(e){}
+  if(!token){
+    window.location.href = "login.html";
+    return;
+  }
+  $("logoutBtn").addEventListener("click", function(){
+    try{ localStorage.removeItem(TOKEN_KEY); }catch(e){}
+    window.location.href = "login.html";
+  });
+  $("digestBtn").addEventListener("click", function(){
+    $("digestBtn").disabled = true;
+    sendDigestNow().then(function(data){
+      var msg = "Today's digest is on its way to your email.";
+      if(data && data.email_status && String(data.email_status).indexOf("pending") === 0){
+        msg = "Digest prepared. " + data.email_status;
+      }
+      $("digestMsg").textContent = msg;
+      $("digestBtn").textContent = "Digest sent";
+    }).catch(function(err){
+      $("digestBtn").disabled = false;
+      showErr(friendlyError(err));
+    });
+  });
+  $("waForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    showErr(""); $("waMsg").textContent = "";
+    $("waBtn").disabled = true;
+    saveWhatsApp($("waNumber").value.trim(), $("waOptIn").checked).then(function(){
+      $("waMsg").textContent = "WhatsApp settings saved.";
+    }).catch(function(err){
+      showErr(friendlyError(err));
+    }).then(function(){
+      $("waBtn").disabled = false;
+    });
+  });
+  $("payForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    showErr(""); $("payMsg").textContent = "";
+    $("payBtn").disabled = true;
+    submitPayment($("trxId").value.trim(), $("payAmount").value, $("payBkash").value.trim()).then(function(){
+      $("payMsg").textContent = "Payment submitted. It will show as Pending verification until it is checked.";
+      $("payForm").reset();
+      return loadPayments();
+    }).catch(function(err){
+      showErr(friendlyError(err));
+    }).then(function(){
+      $("payBtn").disabled = false;
+    });
+  });
+  $("addForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    showErr(""); $("holdMsg").textContent = "";
+    const qty = parseFloat($("addQty").value);
+    const buy = parseFloat($("addBuy").value);
+    if(!$("addSym").value || !qty || qty <= 0 || !(buy >= 0)){
+      showErr("Enter a stock, a quantity and a buy price.");
+      return;
+    }
+    $("addBtn").disabled = true;
+    addHolding($("addSym").value, qty, buy).then(function(){
+      $("holdMsg").textContent = "Holding added.";
+      $("addForm").reset();
+      return loadHoldings();
+    }).catch(function(err){
+      showErr(friendlyError(err));
+    }).then(function(){
+      $("addBtn").disabled = false;
+    });
+  });
+  $("holdingsList").addEventListener("click", function(e){
+    const t = e.target;
+    if(!t || !t.dataset || !t.dataset.act){ return; }
+    const act = t.dataset.act;
+    const id = t.dataset.id;
+    if(act === "delete"){
+      if(!window.confirm("Delete this holding?")){ return; }
+      deleteHolding(id).then(function(){ return loadHoldings(); }).catch(function(err){ showErr(friendlyError(err)); });
+    } else if(act === "edit"){
+      editingId = (id === null || id === undefined) ? null : (isNaN(Number(id)) ? id : Number(id));
+      const found = holdingsCache.filter(function(h){ return String(h.id) === String(id); })[0];
+      if(found){ editingId = found.id; }
+      renderHoldings(holdingsCache);
+    } else if(act === "cancel"){
+      editingId = null;
+      renderHoldings(holdingsCache);
+    } else if(act === "save"){
+      const qty = parseFloat($("editQty").value);
+      const buy = parseFloat($("editBuy").value);
+      if(!qty || qty <= 0 || !(buy >= 0)){ showErr("Enter a quantity and a buy price."); return; }
+      updateHolding(id, qty, buy).then(function(){
+        editingId = null;
+        return loadHoldings();
+      }).catch(function(err){ showErr(friendlyError(err)); });
+    }
+  });
+  loadMe().then(function(me){
+    const st = String(me.subscription_status || "").toLowerCase();
+    const showPay = (st === "trial" || st === "expired");
+    return loadConfig(showPay).then(function(){
+      return loadPayments();
+    });
+  }).catch(function(err){
+    if(needLogin(err)){ goLogin(); return; }
+    showErr(friendlyError(err));
+  });
+  loadSymbols().catch(function(err){ showErr(friendlyError(err)); });
+  loadHoldings().catch(function(err){
+    if(needLogin(err)){ goLogin(); return; }
+    showErr(friendlyError(err));
+  });
+}
+if(typeof document !== "undefined"){ boot(); }
+if(typeof globalThis !== "undefined"){
+  globalThis.__dsebotAccount = {
+    holdingRow: holdingRow, renderHoldings: renderHoldings, renderPayments: renderPayments,
+    statusLabel: statusLabel, paymentStatusLabel: paymentStatusLabel, signalPill: signalPill,
+    gainLossHTML: gainLossHTML, fmt: fmt, addHolding: addHolding, updateHolding: updateHolding,
+    deleteHolding: deleteHolding, saveWhatsApp: saveWhatsApp, sendDigestNow: sendDigestNow,
+    submitPayment: submitPayment, loadMe: loadMe, loadConfig: loadConfig, loadPayments: loadPayments,
+    TOKEN_KEY: TOKEN_KEY, API_BASE: API_BASE
+  };
+}
+</script>
+</body>
+</html>

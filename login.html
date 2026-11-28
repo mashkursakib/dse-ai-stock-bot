@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in / Sign up - DSE AI Stock Bot</title>
+<meta name="description" content="Log in or sign up for DSE AI Stock Bot to track your holdings and get the digest by email and WhatsApp.">
+<style>
+:root{--bg:#f2f2f2;--card:#fff;--text:#2b2b2b;--muted:#6f6f6f;--line:#dcdcdc;--buy:#1a7f37;--sell:#c0392b;--hold:#666}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,Arial,Helvetica,sans-serif;line-height:1.5}
+.wrap{max-width:780px;margin:0 auto;padding:24px 16px 48px}
+header{margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0}
+.dateline{color:var(--muted);font-size:14px;margin:6px 0 0}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:20px}
+h2{font-size:20px;margin:0 0 4px}
+.secsub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.controls input{flex:1;min-width:180px}
+.controls select{flex:1;min-width:0}
+input,select,textarea{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--text);width:100%}
+.fbtn{border:1px solid var(--line);background:#fff;color:var(--text);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit}
+.fbtn.on{background:#3a3a3a;color:#fff;border-color:#3a3a3a}
+.counts{color:var(--muted);font-size:14px;margin:6px 0 4px}
+#list{list-style:none;margin:0;padding:0}
+.row{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--line);padding:12px 6px;cursor:pointer;font:inherit;color:inherit}
+.row:last-child{border-bottom:none}
+.row:hover{background:#f7f7f7}
+.row .l1{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.row .l1>span:last-child{margin-left:auto;text-align:right}
+.row .sym{font-weight:700}
+.row .nm{color:var(--muted);font-size:14px;margin-left:6px}
+.row .pr{font-weight:700;white-space:nowrap}
+.row .sc{color:var(--muted);font-size:14px;white-space:nowrap}
+.row .l2{display:flex;gap:8px;align-items:baseline;margin-top:2px}
+.pill{display:inline-block;padding:1px 10px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.pill.buy{background:#e6f4ea;color:var(--buy)}
+.pill.sell{background:#fdecea;color:var(--sell)}
+.pill.hold{background:#ececec;color:var(--hold)}
+.why{color:var(--muted);font-size:14px}
+.pg{display:flex;gap:10px;align-items:center;margin-top:14px}
+.pg .muted{flex:1;text-align:center}
+#detail .big{font-size:26px;font-weight:700}
+#detail .chg{color:var(--muted)}
+#detail canvas{width:100%;height:auto;aspect-ratio:4/1;display:block;margin:12px 0}
+.kv{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0}
+.kv b{font-size:20px}
+.kv span{display:block;color:var(--muted);font-size:13px}
+#detail ul{margin:8px 0;padding-left:20px}
+#detail li{margin-bottom:4px}
+.note{background:#f6f6f6;border:1px solid var(--line);border-radius:8px;padding:10px 12px;color:#555;font-size:14px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid .full{grid-column:1/-1}
+label{font-size:14px;color:var(--muted);display:block;margin-bottom:4px}
+.btn{background:#3a3a3a;color:#fff;border:none;border-radius:6px;padding:10px 16px;cursor:pointer;font:inherit}
+.btn.ghost{background:#fff;color:var(--text);border:1px solid var(--line)}
+.btn:disabled{opacity:.4;cursor:default}
+.hold{border-bottom:1px solid var(--line);padding:12px 2px}
+.hold .l1{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.hold .l2{display:flex;gap:8px;align-items:baseline;margin-top:2px;flex-wrap:wrap}
+.up{color:var(--buy)}
+.down{color:var(--sell)}
+.err{color:var(--sell);font-size:14px}
+.muted{color:var(--muted);font-size:14px}
+footer{color:var(--muted);font-size:13px;text-align:center;line-height:1.6}
+@media(max-width:560px){
+  .wrap{padding:16px 12px 40px}
+  h1{font-size:24px}
+  section{padding:16px 14px}
+  .controls input{flex:1 1 100%;min-width:0}
+  .fbtn{flex:1;padding:9px 8px;min-height:44px}
+  .controls .btn{flex:1}
+  input,select,textarea{padding:11px 12px}
+  .btn{min-height:44px}
+  .pg{flex-wrap:wrap}
+  .pg .btn{flex:1}
+  .pg .muted{flex-basis:100%;order:3}
+  #detail .big{font-size:22px}
+  .kv{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .grid{grid-template-columns:1fr}
+  .grid .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>DSE AI Stock Bot</h1>
+<p class="sub">Buy, Hold and Sell signals for the Dhaka Stock Exchange.</p>
+<p class="dateline"><a href="index.html" style="color:var(--muted)">Back to the main site</a></p>
+</header>
+
+<p class="err" id="err"></p>
+<p class="muted" id="msg"></p>
+
+<section id="signupSection">
+<h2>Sign up</h2>
+<p class="secsub">Start a 7-day free trial. Two digests a day, Sun to Thu, morning and closing, sent to your email and WhatsApp.</p>
+<form id="signupForm">
+<div class="grid">
+<div><label for="suEmail">Email</label><input id="suEmail" type="email" required placeholder="you@example.com" autocomplete="email"></div>
+<div><label for="suPass">Password</label><input id="suPass" type="password" required minlength="8" placeholder="At least 8 characters" autocomplete="new-password"></div>
+<div class="full"><label for="suWa">WhatsApp number (optional, with country code)</label><input id="suWa" type="tel" placeholder="+880 1XXXXXXXXX" autocomplete="tel"></div>
+<div class="full"><button class="btn" type="submit" id="suBtn">Create account</button></div>
+</div>
+</form>
+<p class="muted">After you sign up, we send a verification email. The subscription price and payment details are set by the owner.</p>
+</section>
+
+<section id="loginSection">
+<h2>Log in</h2>
+<p class="secsub">Log in to see your account, holdings and digest settings.</p>
+<form id="loginForm">
+<div class="grid">
+<div><label for="liEmail">Email</label><input id="liEmail" type="email" required placeholder="you@example.com" autocomplete="email"></div>
+<div><label for="liPass">Password</label><input id="liPass" type="password" required placeholder="Your password" autocomplete="current-password"></div>
+<div class="full"><button class="btn" type="submit" id="liBtn">Log in</button></div>
+</div>
+</form>
+<p><a href="#" id="forgotLink" style="color:var(--muted)">Forgot your password?</a></p>
+<div id="forgotBox" style="display:none;margin-top:12px">
+<form id="forgotForm">
+<label for="fgEmail">Email</label>
+<input id="fgEmail" type="email" required placeholder="you@example.com" autocomplete="email">
+<div style="margin-top:8px"><button class="btn" type="submit" id="fgBtn">Send reset link</button></div>
+</form>
+</div>
+</section>
+
+<section id="resetSection" style="display:none">
+<h2>Set a new password</h2>
+<p class="secsub">Choose a new password for your account.</p>
+<form id="resetForm">
+<div class="grid">
+<div class="full"><label for="rsPass">New password</label><input id="rsPass" type="password" required minlength="8" placeholder="At least 8 characters" autocomplete="new-password"></div>
+<div class="full"><button class="btn" type="submit" id="rsBtn">Set new password</button></div>
+</div>
+</form>
+</section>
+
+<footer>
+<p>This is research, not investment advice. Prices can fall as well as rise, and past prices do not predict future returns.</p>
+<p><a href="index.html" style="color:var(--muted)">Back to the main site</a></p>
+</footer>
+</div>
+<script>
+"use strict";
+const API_BASE = "https://dse-ai-stock-bot-api.onrender.com"; // Deployed API base URL.
+const TOKEN_KEY = "dsebot_token";
+
+function $(id){ return document.getElementById(id); }
+function showErr(msg){ $("err").textContent = msg || ""; }
+function showMsg(msg){ $("msg").textContent = msg || ""; }
+function friendlyError(err){
+  const m = (err && err.message) ? err.message : "";
+  if(!m){ return "Something went wrong. Please try again."; }
+  if(/network|failed to fetch/i.test(m)){ return "Could not reach the server. Check your connection and try again."; }
+  return m;
+}
+async function readError(res){
+  try{
+    const d = await res.json();
+    if(d && typeof d.detail === "string" && d.detail){ return d.detail; }
+  }catch(e){}
+  return "Request failed (" + res.status + "). Please try again.";
+}
+async function apiCall(path, opts){
+  opts = opts || {};
+  const res = await fetch(API_BASE + path, {
+    method: opts.method || "GET",
+    headers: {"Content-Type": "application/json"},
+    body: opts.body ? JSON.stringify(opts.body) : undefined
+  });
+  if(!res.ok){ throw new Error(await readError(res)); }
+  try{ return await res.json(); }catch(e){ return {}; }
+}
+async function loginWith(email, password){
+  const data = await apiCall("/api/auth/login", {method: "POST", body: {email: email, password: password}});
+  const token = (data && (data.access_token || data.token)) || "";
+  if(!token){ throw new Error("Login did not return a token. Please try again."); }
+  localStorage.setItem(TOKEN_KEY, token);
+  window.location.href = "account.html";
+  return data;
+}
+async function signupWith(email, password, whatsapp){
+  const body = {email: email, password: password};
+  if(whatsapp){ body.whatsapp_number = whatsapp; }
+  return apiCall("/api/auth/signup", {method: "POST", body: body});
+}
+async function forgotWith(email){
+  return apiCall("/api/auth/forgot", {method: "POST", body: {email: email}});
+}
+async function verifyToken(token){
+  return apiCall("/api/auth/verify", {method: "POST", body: {token: token}});
+}
+async function resetWith(token, newPassword){
+  return apiCall("/api/auth/reset", {method: "POST", body: {token: token, new_password: newPassword}});
+}
+function boot(){
+  const params = new URLSearchParams(window.location.search);
+  const verify = params.get("verify");
+  const reset = params.get("reset");
+  if(verify){
+    showMsg("Verifying your email...");
+    verifyToken(verify).then(function(){
+      showMsg("Your email is verified. You can now log in below.");
+    }).catch(function(err){
+      showMsg("");
+      showErr(friendlyError(err));
+    });
+  }
+  if(reset){
+    $("resetSection").style.display = "block";
+  }
+  $("signupForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    showErr(""); showMsg("");
+    $("suBtn").disabled = true;
+    signupWith($("suEmail").value.trim(), $("suPass").value, $("suWa").value.trim()).then(function(data){
+      showMsg((data && (data.note || data.message)) || "Account created. Check your email to verify your account.");
+      $("signupForm").reset();
+    }).catch(function(err){
+      showErr(friendlyError(err));
+    }).then(function(){
+      $("suBtn").disabled = false;
+    });
+  });
+  $("loginForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    showErr(""); showMsg("");
+    $("liBtn").disabled = true;
+    loginWith($("liEmail").value.trim(), $("liPass").value).then(function(){
+      showMsg("Logged in. Opening your account...");
+    }).catch(function(err){
+      showErr(friendlyError(err));
+    }).then(function(){
+      $("liBtn").disabled = false;
+    });
+  });
+  $("forgotLink").addEventListener("click", function(e){
+    e.preventDefault();
+    const box = $("forgotBox");
+    box.style.display = (box.style.display === "none") ? "block" : "none";
+  });
+  $("forgotForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    showErr(""); showMsg("");
+    $("fgBtn").disabled = true;
+    forgotWith($("fgEmail").value.trim()).then(function(data){
+      showMsg((data && data.message) || "If an account exists for that email, a password reset link is on its way.");
+      $("forgotForm").reset();
+    }).catch(function(err){
+      showErr(friendlyError(err));
+    }).then(function(){
+      $("fgBtn").disabled = false;
+    });
+  });
+  $("resetForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    showErr(""); showMsg("");
+    $("rsBtn").disabled = true;
+    resetWith(params.get("reset") || "", $("rsPass").value).then(function(){
+      showMsg("Your password is set. You can now log in below.");
+      $("resetForm").reset();
+    }).catch(function(err){
+      showErr(friendlyError(err));
+    }).then(function(){
+      $("rsBtn").disabled = false;
+    });
+  });
+}
+if(typeof document !== "undefined"){ boot(); }
+if(typeof globalThis !== "undefined"){
+  globalThis.__dsebotLogin = {
+    loginWith: loginWith, signupWith: signupWith, forgotWith: forgotWith,
+    verifyToken: verifyToken, resetWith: resetWith, friendlyError: friendlyError,
+    TOKEN_KEY: TOKEN_KEY, API_BASE: API_BASE
+  };
+}
+</script>
+</body>
+</html>
