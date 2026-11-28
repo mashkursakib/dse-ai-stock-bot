@@ -9,7 +9,7 @@
 :root{--bg:#f2f2f2;--card:#fff;--text:#2b2b2b;--muted:#6f6f6f;--line:#dcdcdc;--buy:#1a7f37;--sell:#c0392b;--hold:#666}
 *{box-sizing:border-box}
 html,body{overflow-x:hidden}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,Arial,Helvetica,sans-serif;line-height:1.5}
 .wrap{max-width:780px;margin:0 auto;padding:24px 16px 48px}
 header{margin-bottom:20px}
 h1{font-size:28px;margin:0 0 4px}
@@ -21,17 +21,18 @@ h2{font-size:20px;margin:0 0 4px}
 .controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
 .controls input{flex:1;min-width:180px}
 .controls select{flex:1;min-width:0}
-input,select,textarea{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--text)}
+input,select,textarea{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--text);width:100%}
 .fbtn{border:1px solid var(--line);background:#fff;color:var(--text);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit}
 .fbtn.on{background:#3a3a3a;color:#fff;border-color:#3a3a3a}
 .counts{color:var(--muted);font-size:14px;margin:6px 0 4px}
 #list{list-style:none;margin:0;padding:0}
-.row{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--line);padding:12px 2px;cursor:pointer;font:inherit;color:inherit}
+.row{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--line);padding:12px 6px;cursor:pointer;font:inherit;color:inherit}
 .row:last-child{border-bottom:none}
 .row:hover{background:#f7f7f7}
-.row .l1{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.row .l1{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.row .l1>span:last-child{margin-left:auto;text-align:right}
 .row .sym{font-weight:700}
-.row .nm{color:var(--muted);font-size:14px}
+.row .nm{color:var(--muted);font-size:14px;margin-left:6px}
 .row .pr{font-weight:700;white-space:nowrap}
 .row .sc{color:var(--muted);font-size:14px;white-space:nowrap}
 .row .l2{display:flex;gap:8px;align-items:baseline;margin-top:2px}
@@ -44,7 +45,7 @@ input,select,textarea{font:inherit;padding:9px 10px;border:1px solid var(--line)
 .pg .muted{flex:1;text-align:center}
 #detail .big{font-size:26px;font-weight:700}
 #detail .chg{color:var(--muted)}
-#detail canvas{width:100%;height:180px;display:block;margin:12px 0}
+#detail canvas{width:100%;height:auto;aspect-ratio:4/1;display:block;margin:12px 0}
 .kv{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0}
 .kv b{font-size:20px}
 .kv span{display:block;color:var(--muted);font-size:13px}
@@ -69,18 +70,18 @@ footer{color:var(--muted);font-size:13px;text-align:center;line-height:1.6}
   .wrap{padding:16px 12px 40px}
   h1{font-size:24px}
   section{padding:16px 14px}
-  .controls input{min-width:0}
-  .fbtn{padding:9px 16px;min-height:44px}
+  .controls input{flex:1 1 100%;min-width:0}
+  .fbtn{flex:1;padding:9px 8px;min-height:44px}
+  .controls .btn{flex:1}
   input,select,textarea{padding:11px 12px}
   .btn{min-height:44px}
-  .row .l1{flex-wrap:wrap}
   .pg{flex-wrap:wrap}
   .pg .btn{flex:1}
   .pg .muted{flex-basis:100%;order:3}
   #detail .big{font-size:22px}
-  #detail canvas{height:auto;aspect-ratio:4/1}
   .kv{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .grid{grid-template-columns:1fr}
+  .grid .btn{width:100%}
 }
 </style>
 </head>
@@ -105,9 +106,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;line-height:1.6}
 <p class="counts" id="counts"></p>
 <ul id="list"></ul>
 <div class="pg">
-<button class="btn ghost" id="prevBtn">\u2190 Previous</button>
+<button class="btn ghost" id="prevBtn">← Previous</button>
 <span class="muted" id="pageInfo"></span>
-<button class="btn ghost" id="nextBtn">Next \u2192</button>
+<button class="btn ghost" id="nextBtn">Next →</button>
 </div>
 </section>
 
@@ -270,24 +271,41 @@ function renderList(){
   document.getElementById("nextBtn").disabled=page>=pages;
 }
 function select(sym){selected=sym;document.getElementById("pick").value=sym;renderDetail();}
-function drawChart(vals){
+let lastChart=null;
+function drawChart(vals,dates){
   const cv=document.getElementById("chart");if(!cv)return;
+  const dpr=window.devicePixelRatio||1;
+  const cw=cv.clientWidth||720;
+  cv.width=Math.round(cw*dpr);cv.height=Math.round(cw*dpr/4);
   const ctx=cv.getContext("2d");
-  const W=cv.width,H=cv.height,pad=8;
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  const W=cw,H=cw/4,pad=8,padT=16,padB=20;
   const mn=Math.min.apply(null,vals),mx=Math.max.apply(null,vals),rg=(mx-mn)||1;
+  const xFor=function(j){return pad+j*(W-2*pad)/(vals.length-1);};
+  const yFor=function(v){return padT+(1-(v-mn)/rg)*(H-padT-padB);};
   ctx.clearRect(0,0,W,H);
-  ctx.strokeStyle="#dcdcdc";ctx.beginPath();ctx.moveTo(0,H-pad);ctx.lineTo(W,H-pad);ctx.stroke();
+  ctx.strokeStyle="#dcdcdc";ctx.beginPath();ctx.moveTo(0,H-padB);ctx.lineTo(W,H-padB);ctx.stroke();
   ctx.beginPath();
-  vals.forEach(function(v,j){const x=pad+j*(W-2*pad)/(vals.length-1);const y=H-pad-((v-mn)/rg)*(H-2*pad);if(j===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);});
+  vals.forEach(function(v,j){const x=xFor(j),y=yFor(v);if(j===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);});
   ctx.strokeStyle="#666";ctx.lineWidth=2;ctx.stroke();
-  const lx=W-pad,ly=H-pad-((vals[vals.length-1]-mn)/rg)*(H-2*pad);
+  const lx=xFor(vals.length-1),ly=yFor(vals[vals.length-1]);
   ctx.fillStyle="#1a7f37";ctx.beginPath();ctx.arc(lx,ly,4,0,7);ctx.fill();
+  ctx.fillStyle="#6f6f6f";ctx.font="12px Roboto, Arial, sans-serif";
+  ctx.fillText(fmt(mx),pad,12);
+  ctx.fillText(fmt(mn),pad,H-padB-4);
+  if(dates&&dates.length>1){
+    const s0=dates[0],s1=dates[dates.length-1];
+    ctx.fillText(s0,pad,H-4);
+    ctx.fillText(s1,W-pad-12-ctx.measureText(s1).width,H-4);
+  }
+  lastChart={vals:vals,dates:dates};
 }
 function renderDetail(){
   const a=ALL.filter(function(x){return x.sym===selected;})[0];
   const s=compact(selected);
   const c=s.c;
   const win=c.slice(-126);
+  const winDates=s.dates.slice(-126);
   const f=a.fund;
   const pe=(f.pe===null||f.pe===undefined)?"\u2014":f.pe;
   const dy=(f.dy===null||f.dy===undefined)?"\u2014":f.dy.toFixed(1)+"%";
@@ -303,7 +321,7 @@ function renderDetail(){
     +(sector?'<div><b>'+sector+'</b><span>Sector</span></div>':'')+'</div>'
     +'<ul>'+a.reasons.map(function(r){return '<li>'+r+'</li>';}).join("")+'</ul>'
     +'<p class="muted">P/E and dividend yield are from DSE Intelligence, 15 Nov 2026, where published. Chart shows the last 6 months of closes.</p>';
-  drawChart(win);
+  drawChart(win,winDates);
 }
 
 const KEY="dsebot_portfolio_v1";
@@ -379,6 +397,7 @@ function boot(){
   });
   document.getElementById("boId").addEventListener("change",function(e){pf.boId=e.target.value.trim();save();});
   document.getElementById("broker").addEventListener("change",function(e){pf.broker=e.target.value.trim();save();});
+  window.addEventListener("resize",function(){if(lastChart)drawChart(lastChart.vals,lastChart.dates);});
   renderList();select("GP");renderPortfolio();
 }
 if(typeof document!=="undefined"){boot();}
