@@ -1,0 +1,65 @@
+name: Refresh DSE data
+
+# Regenerate index.html from fresh DSE day-end exports and redeploy the
+# static site. Runs Sun-Thu at 10:00 UTC (16:00 Dhaka, after the 15:00
+# DSE close) and on demand. The run never fails just because today's
+# bars are not published yet: the fetcher writes whatever the API
+# returns and gen.py's footer shows the actual date range.
+on:
+  schedule:
+    - cron: "0 10 * * 0-4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      DSE_EXPORTS: ./exports
+      DSE_FUNDAMENTALS: ./fundamentals.json
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch DSE exports
+        run: python3 tools/fetch_exports.py ./exports
+
+      - name: Rebuild index.html
+        run: python3 gen.py --exports ./exports --fundamentals ./fundamentals.json
+
+      - name: Commit index.html if changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if git diff --cached --quiet; then
+            echo "index.html unchanged, nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          LATEST=$(python3 -c "import json; print(json.load(open('exports/manifest.json'))['last_date'])")
+          git commit -m "Refresh DSE data to ${LATEST}"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Render deploy
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$RENDER_DEPLOY_HOOK" ]; then
+            echo "NOTE: RENDER_DEPLOY_HOOK is not set, skipping Render deploy trigger."
+            exit 0
+          fi
+          curl -X POST "$RENDER_DEPLOY_HOOK"
