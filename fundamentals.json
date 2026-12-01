@@ -1,0 +1,2042 @@
+{
+ "1JANATAMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "1STPRIMFMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "AAMRANET": {
+  "pe": 8.33,
+  "dy": 4.88,
+  "sector": "IT Sector"
+ },
+ "AAMRATECH": {
+  "pe": null,
+  "dy": 0.56,
+  "sector": "IT Sector"
+ },
+ "ABB1STMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "ABBANK": {
+  "pe": null,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "ACFL": {
+  "pe": 126.67,
+  "dy": 3.76,
+  "sector": "Textile"
+ },
+ "ACHIASF": {
+  "pe": 25.64,
+  "dy": 3.55,
+  "sector": "SME"
+ },
+ "ACI": {
+  "pe": null,
+  "dy": 1.4,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ACIFORMULA": {
+  "pe": 16.43,
+  "dy": 1.94,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ACMELAB": {
+  "pe": 7.0,
+  "dy": 4.35,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ACMEPL": {
+  "pe": null,
+  "dy": 0.0,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ACTIVEFINE": {
+  "pe": 40.91,
+  "dy": 0.56,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ADNTEL": {
+  "pe": 21.45,
+  "dy": 1.83,
+  "sector": "IT Sector"
+ },
+ "ADVENT": {
+  "pe": 19.17,
+  "dy": 0.36,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "AFCAGRO": {
+  "pe": 22.73,
+  "dy": 1.0,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "AFTABAUTO": {
+  "pe": null,
+  "dy": 3.8,
+  "sector": "Engineering"
+ },
+ "AGNISYSL": {
+  "pe": 34.69,
+  "dy": 0.89,
+  "sector": "IT Sector"
+ },
+ "AGRANINS": {
+  "pe": 182.78,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "AIBL1STIMF": {
+  "pe": 104.0,
+  "dy": 1.15,
+  "sector": "Mutual Funds"
+ },
+ "AIL": {
+  "pe": 11.44,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "AL-HAJTEX": {
+  "pe": null,
+  "dy": 0.37,
+  "sector": "Textile"
+ },
+ "ALARABANK": {
+  "pe": 22.58,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "ALIF": {
+  "pe": 13.33,
+  "dy": 2.27,
+  "sector": "Textile"
+ },
+ "ALLTEX": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "AMANFEED": {
+  "pe": 139.55,
+  "dy": 3.75,
+  "sector": "Miscellaneous"
+ },
+ "AMBEEPHA": {
+  "pe": 318.14,
+  "dy": 0.14,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "AMCL(PRAN)": {
+  "pe": 41.34,
+  "dy": 1.55,
+  "sector": "Food & Allied"
+ },
+ "AMPL": {
+  "pe": 124.31,
+  "dy": 1.66,
+  "sector": "SME"
+ },
+ "ANLIMAYARN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "ANWARGALV": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "AOL": {
+  "pe": 9.22,
+  "dy": 6.49,
+  "sector": "Fuel & Power"
+ },
+ "AOPLC": {
+  "pe": 6.69,
+  "dy": null,
+  "sector": "SME"
+ },
+ "APEXFOODS": {
+  "pe": 49.55,
+  "dy": 0.63,
+  "sector": "Food & Allied"
+ },
+ "APEXFOOT": {
+  "pe": 19.61,
+  "dy": null,
+  "sector": "Tannery Industries"
+ },
+ "APEXSPINN": {
+  "pe": 112.86,
+  "dy": 0.49,
+  "sector": "Textile"
+ },
+ "APEXTANRY": {
+  "pe": null,
+  "dy": null,
+  "sector": "Tannery Industries"
+ },
+ "APEXWEAV": {
+  "pe": null,
+  "dy": null,
+  "sector": "SME"
+ },
+ "APOLOISPAT": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "ARAMIT": {
+  "pe": 77.75,
+  "dy": 1.23,
+  "sector": "Miscellaneous"
+ },
+ "ARAMITCEM": {
+  "pe": null,
+  "dy": null,
+  "sector": "Cement"
+ },
+ "ARGONDENIM": {
+  "pe": 12.74,
+  "dy": 4.67,
+  "sector": "Textile"
+ },
+ "ASIAINS": {
+  "pe": 18.52,
+  "dy": 2.58,
+  "sector": "Insurance"
+ },
+ "ASIAPACINS": {
+  "pe": 17.69,
+  "dy": 3.15,
+  "sector": "Insurance"
+ },
+ "ASIATICLAB": {
+  "pe": 53.21,
+  "dy": 0.9,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ATLASBANG": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "AZIZPIPES": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "BANGAS": {
+  "pe": 422.86,
+  "dy": 0.25,
+  "sector": "Food & Allied"
+ },
+ "BANKASIA": {
+  "pe": 5.63,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "BARKAPOWER": {
+  "pe": 30.28,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "BATASHOE": {
+  "pe": 1046.47,
+  "dy": 2.79,
+  "sector": "Tannery Industries"
+ },
+ "BATBC": {
+  "pe": 17.31,
+  "dy": 1.6,
+  "sector": "Food & Allied"
+ },
+ "BAYLEASING": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "BBS": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "BBSCABLES": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "BDAUTOCA": {
+  "pe": 1045.56,
+  "dy": 0.11,
+  "sector": "Engineering"
+ },
+ "BDCOM": {
+  "pe": 34.42,
+  "dy": null,
+  "sector": "IT Sector"
+ },
+ "BDFINANCE": {
+  "pe": 9.66,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "BDLAMPS": {
+  "pe": null,
+  "dy": 0.48,
+  "sector": "Engineering"
+ },
+ "BDPAINTS": {
+  "pe": 87.19,
+  "dy": 0.36,
+  "sector": "SME"
+ },
+ "BDTHAI": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "BDTHAIFOOD": {
+  "pe": null,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "BDWELDING": {
+  "pe": null,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "BEACHHATCH": {
+  "pe": 11.13,
+  "dy": 4.42,
+  "sector": "Food & Allied"
+ },
+ "BEACONPHAR": {
+  "pe": 23.98,
+  "dy": 2.14,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "BENGALBISC": {
+  "pe": 22.16,
+  "dy": 1.59,
+  "sector": "SME"
+ },
+ "BENGALWTL": {
+  "pe": 39.45,
+  "dy": 2.3,
+  "sector": "Engineering"
+ },
+ "BERGERPBL": {
+  "pe": 19.18,
+  "dy": 3.56,
+  "sector": "Miscellaneous"
+ },
+ "BESTHLDNG": {
+  "pe": 9.86,
+  "dy": 7.09,
+  "sector": "Travel & Leisure"
+ },
+ "BEXIMCO": {
+  "pe": null,
+  "dy": null,
+  "sector": "Miscellaneous"
+ },
+ "BGIC": {
+  "pe": 25.03,
+  "dy": 2.91,
+  "sector": "Insurance"
+ },
+ "BIFC": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "BNICL": {
+  "pe": 32.85,
+  "dy": 1.39,
+  "sector": "Insurance"
+ },
+ "BNIPLC": {
+  "pe": 30.54,
+  "dy": 1.5,
+  "sector": "Insurance"
+ },
+ "BPML": {
+  "pe": null,
+  "dy": null,
+  "sector": "Paper & Printing"
+ },
+ "BPPL": {
+  "pe": 17.15,
+  "dy": 0.85,
+  "sector": "Fuel & Power"
+ },
+ "BRACBANK": {
+  "pe": 7.34,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "BSC": {
+  "pe": 5.15,
+  "dy": 2.41,
+  "sector": "Miscellaneous"
+ },
+ "BSCPLC": {
+  "pe": 12.83,
+  "dy": 2.83,
+  "sector": "Telecommunication"
+ },
+ "BSRMLTD": {
+  "pe": 4.74,
+  "dy": 5.13,
+  "sector": "Engineering"
+ },
+ "BSRMSTEEL": {
+  "pe": 7.1,
+  "dy": 5.12,
+  "sector": "Engineering"
+ },
+ "BXPHARMA": {
+  "pe": 11.4,
+  "dy": 2.68,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "CAPITECGBF": {
+  "pe": 7.17,
+  "dy": 11.84,
+  "sector": "Mutual Funds"
+ },
+ "CAPMBDBLMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "CAPMIBBLMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "CENTRALINS": {
+  "pe": 22.83,
+  "dy": 2.81,
+  "sector": "Insurance"
+ },
+ "CENTRALPHL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "CITYBANK": {
+  "pe": 3.32,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "CITYGENINS": {
+  "pe": 40.35,
+  "dy": 0.73,
+  "sector": "Insurance"
+ },
+ "CLICL": {
+  "pe": 257.65,
+  "dy": 0.91,
+  "sector": "Insurance"
+ },
+ "CNATEX": {
+  "pe": 12.63,
+  "dy": 2.08,
+  "sector": "Textile"
+ },
+ "CONFIDCEM": {
+  "pe": 5.22,
+  "dy": 1.71,
+  "sector": "Cement"
+ },
+ "CONTININS": {
+  "pe": 20.53,
+  "dy": 1.62,
+  "sector": "Insurance"
+ },
+ "COPPERTECH": {
+  "pe": 35.07,
+  "dy": 0.86,
+  "sector": "Engineering"
+ },
+ "CRAFTSMAN": {
+  "pe": 18.39,
+  "dy": 3.68,
+  "sector": "SME"
+ },
+ "CROWNCEMNT": {
+  "pe": 12.48,
+  "dy": 3.72,
+  "sector": "Cement"
+ },
+ "CRYSTALINS": {
+  "pe": 19.52,
+  "dy": 1.84,
+  "sector": "Insurance"
+ },
+ "CVOPRL": {
+  "pe": 34.82,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "DACCADYE": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "DAFODILCOM": {
+  "pe": 955.63,
+  "dy": null,
+  "sector": "IT Sector"
+ },
+ "DBH": {
+  "pe": 8.25,
+  "dy": 3.88,
+  "sector": "Financial Institutions"
+ },
+ "DBH1STMF": {
+  "pe": 17.59,
+  "dy": 5.88,
+  "sector": "Mutual Funds"
+ },
+ "DELTALIFE": {
+  "pe": null,
+  "dy": 5.02,
+  "sector": "Insurance"
+ },
+ "DELTASPINN": {
+  "pe": 23.79,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "DESCO": {
+  "pe": null,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "DESHBANDHU": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "DGIC": {
+  "pe": 301.25,
+  "dy": 0.41,
+  "sector": "Insurance"
+ },
+ "DHAKABANK": {
+  "pe": 4.26,
+  "dy": 8.85,
+  "sector": "Bank"
+ },
+ "DHAKAINS": {
+  "pe": 24.36,
+  "dy": 2.39,
+  "sector": "Insurance"
+ },
+ "DOMINAGE": {
+  "pe": 1296.0,
+  "dy": 0.05,
+  "sector": "Engineering"
+ },
+ "DOREENPWR": {
+  "pe": 12.19,
+  "dy": 2.57,
+  "sector": "Fuel & Power"
+ },
+ "DSHGARME": {
+  "pe": 160.0,
+  "dy": 0.26,
+  "sector": "Textile"
+ },
+ "DSSL": {
+  "pe": 67.86,
+  "dy": 0.53,
+  "sector": "Textile"
+ },
+ "DULAMIACOT": {
+  "pe": 757.6,
+  "dy": 0.16,
+  "sector": "Textile"
+ },
+ "DUTCHBANGL": {
+  "pe": 4.65,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "EASTERNINS": {
+  "pe": 18.78,
+  "dy": 2.77,
+  "sector": "Insurance"
+ },
+ "EASTLAND": {
+  "pe": 24.36,
+  "dy": 3.73,
+  "sector": "Insurance"
+ },
+ "EASTRNLUB": {
+  "pe": 34.79,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "EBL": {
+  "pe": 4.51,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "EBL1STMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "EBLNRBMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "ECABLES": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "EGEN": {
+  "pe": 28.53,
+  "dy": 1.05,
+  "sector": "IT Sector"
+ },
+ "EHL": {
+  "pe": 8.88,
+  "dy": 3.41,
+  "sector": "Services & Real Estate"
+ },
+ "EIL": {
+  "pe": 25.0,
+  "dy": 1.69,
+  "sector": "Insurance"
+ },
+ "EMERALDOIL": {
+  "pe": 36.3,
+  "dy": 3.77,
+  "sector": "Food & Allied"
+ },
+ "ENVOYTEX": {
+  "pe": 9.76,
+  "dy": 3.66,
+  "sector": "Textile"
+ },
+ "EPGL": {
+  "pe": null,
+  "dy": 1.16,
+  "sector": "Fuel & Power"
+ },
+ "ESQUIRENIT": {
+  "pe": 45.45,
+  "dy": 5.0,
+  "sector": "Textile"
+ },
+ "ETL": {
+  "pe": 48.62,
+  "dy": 1.77,
+  "sector": "Textile"
+ },
+ "EXIM1STMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "FAMILYTEX": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "FARCHEM": {
+  "pe": 187.78,
+  "dy": null,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "FAREASTFIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "FAREASTLIF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "FASFIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "FBFIF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "FEDERALINS": {
+  "pe": 23.91,
+  "dy": 3.8,
+  "sector": "Insurance"
+ },
+ "FEKDIL": {
+  "pe": 13.27,
+  "dy": 5.29,
+  "sector": "Textile"
+ },
+ "FINEFOODS": {
+  "pe": 114.69,
+  "dy": 0.29,
+  "sector": "Food & Allied"
+ },
+ "FIRSTFIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "FORTUNE": {
+  "pe": 124.55,
+  "dy": 0.36,
+  "sector": "Tannery Industries"
+ },
+ "FUWANGCER": {
+  "pe": 103.64,
+  "dy": 0.88,
+  "sector": "Ceramics Sector"
+ },
+ "FUWANGFOOD": {
+  "pe": null,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "GBBPOWER": {
+  "pe": 124.55,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "GEMINISEA": {
+  "pe": 21.11,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "GENEXIL": {
+  "pe": 14.47,
+  "dy": 0.32,
+  "sector": "IT Sector"
+ },
+ "GENNEXT": {
+  "pe": 34.29,
+  "dy": 4.17,
+  "sector": "Textile"
+ },
+ "GHAIL": {
+  "pe": null,
+  "dy": 0.85,
+  "sector": "Food & Allied"
+ },
+ "GHCL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "GLDNJMF": {
+  "pe": 23.43,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "GLOBALINS": {
+  "pe": 30.7,
+  "dy": 2.53,
+  "sector": "Insurance"
+ },
+ "GOLDENSON": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "GP": {
+  "pe": 10.39,
+  "dy": 9.45,
+  "sector": "Telecommunication"
+ },
+ "GPHISPAT": {
+  "pe": 220.0,
+  "dy": 1.3,
+  "sector": "Engineering"
+ },
+ "GQBALLPEN": {
+  "pe": null,
+  "dy": 0.16,
+  "sector": "Miscellaneous"
+ },
+ "GRAMEENS2": {
+  "pe": 14.51,
+  "dy": 7.56,
+  "sector": "Mutual Funds"
+ },
+ "GREENDELMF": {
+  "pe": 32.14,
+  "dy": 3.33,
+  "sector": "Mutual Funds"
+ },
+ "GREENDELT": {
+  "pe": 10.88,
+  "dy": 4.56,
+  "sector": "Insurance"
+ },
+ "GSPFINANCE": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "HAKKANIPUL": {
+  "pe": 948.57,
+  "dy": 0.75,
+  "sector": "Paper & Printing"
+ },
+ "HAMI": {
+  "pe": null,
+  "dy": null,
+  "sector": "Miscellaneous"
+ },
+ "HEIDELBCEM": {
+  "pe": 54.45,
+  "dy": 0.57,
+  "sector": "Cement"
+ },
+ "HFL": {
+  "pe": 55.79,
+  "dy": 4.72,
+  "sector": "Textile"
+ },
+ "HIMADRI": {
+  "pe": 79.76,
+  "dy": 0.16,
+  "sector": "SME"
+ },
+ "HRTEX": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "HWAWELLTEX": {
+  "pe": 12.69,
+  "dy": 4.33,
+  "sector": "Textile"
+ },
+ "IBNSINA": {
+  "pe": 14.71,
+  "dy": 2.15,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "IBP": {
+  "pe": null,
+  "dy": 0.11,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ICB": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "ICB3RDNRB": {
+  "pe": 4.0,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "ICBAGRANI1": {
+  "pe": 5.56,
+  "dy": 5.33,
+  "sector": "Mutual Funds"
+ },
+ "ICBAMCL2ND": {
+  "pe": 8.1,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "ICBEPMF1S1": {
+  "pe": 5.18,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "ICBIBANK": {
+  "pe": null,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "ICBSONALI1": {
+  "pe": 6.25,
+  "dy": null,
+  "sector": "MutFund"
+ },
+ "ICICL": {
+  "pe": 35.04,
+  "dy": 2.53,
+  "sector": "Insurance"
+ },
+ "IDLC": {
+  "pe": 7.37,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "IFADAUTOS": {
+  "pe": null,
+  "dy": 0.87,
+  "sector": "Engineering"
+ },
+ "IFIC": {
+  "pe": null,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "IFIC1STMF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "IFILISLMF1": {
+  "pe": 5.63,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "ILFSL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "INDEXAGRO": {
+  "pe": 11.61,
+  "dy": null,
+  "sector": "Miscellaneous"
+ },
+ "INTECH": {
+  "pe": null,
+  "dy": null,
+  "sector": "IT Sector"
+ },
+ "INTRACO": {
+  "pe": 29.77,
+  "dy": 0.49,
+  "sector": "Fuel & Power"
+ },
+ "IPDC": {
+  "pe": 27.57,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "ISLAMIBANK": {
+  "pe": 27.53,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "ISLAMICFIN": {
+  "pe": 23.85,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "ISLAMIINS": {
+  "pe": 19.12,
+  "dy": 3.07,
+  "sector": "Insurance"
+ },
+ "ISNLTD": {
+  "pe": null,
+  "dy": null,
+  "sector": "IT Sector"
+ },
+ "ITC": {
+  "pe": 11.3,
+  "dy": 2.93,
+  "sector": "IT Sector"
+ },
+ "JAMUNABANK": {
+  "pe": 4.09,
+  "dy": 11.98,
+  "sector": "Bank"
+ },
+ "JAMUNAOIL": {
+  "pe": 2.89,
+  "dy": 10.63,
+  "sector": "Fuel & Power"
+ },
+ "JANATAINS": {
+  "pe": 29.45,
+  "dy": 3.09,
+  "sector": "Insurance"
+ },
+ "JHRML": {
+  "pe": 21.51,
+  "dy": 1.25,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "JMISMDL": {
+  "pe": 91.61,
+  "dy": 0.73,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "JUTESPINN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Jute"
+ },
+ "KARNAPHULI": {
+  "pe": 25.35,
+  "dy": 1.85,
+  "sector": "Insurance"
+ },
+ "KAY&QUE": {
+  "pe": 37.85,
+  "dy": 0.11,
+  "sector": "Engineering"
+ },
+ "KBPPWBIL": {
+  "pe": 111.11,
+  "dy": 3.33,
+  "sector": "Miscellaneous"
+ },
+ "KBSEED": {
+  "pe": 13.13,
+  "dy": 1.14,
+  "sector": "SME"
+ },
+ "KDSALTD": {
+  "pe": 20.09,
+  "dy": 2.27,
+  "sector": "Engineering"
+ },
+ "KEYACOSMET": {
+  "pe": 21.43,
+  "dy": 2.22,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "KFL": {
+  "pe": 14.65,
+  "dy": 0.96,
+  "sector": "SME"
+ },
+ "KOHINOOR": {
+  "pe": 29.91,
+  "dy": null,
+  "sector": "PharmaChem"
+ },
+ "KPCL": {
+  "pe": 36.55,
+  "dy": 4.72,
+  "sector": "Fuel & Power"
+ },
+ "KPPL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Paper & Printing"
+ },
+ "KTL": {
+  "pe": null,
+  "dy": 0.2,
+  "sector": "Textile"
+ },
+ "LANKABAFIN": {
+  "pe": 26.86,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "LBS": {
+  "pe": 24.6,
+  "dy": null,
+  "sector": "ATB"
+ },
+ "LEGACYFOOT": {
+  "pe": 1268.0,
+  "dy": 0.08,
+  "sector": "Tannery Industries"
+ },
+ "LHB": {
+  "pe": 11.05,
+  "dy": 8.23,
+  "sector": "Cement"
+ },
+ "LIBRAINFU": {
+  "pe": 3442.67,
+  "dy": null,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "LINDEBD": {
+  "pe": 27.54,
+  "dy": 1.61,
+  "sector": "Fuel & Power"
+ },
+ "LOVELLO": {
+  "pe": 27.15,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "LRBDL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "LRGLOBMF1": {
+  "pe": 13.79,
+  "dy": 7.5,
+  "sector": "Mutual Funds"
+ },
+ "MAGURAPLEX": {
+  "pe": 23.39,
+  "dy": 1.31,
+  "sector": "Paper & Printing"
+ },
+ "MAKSONSPIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "MALEKSPIN": {
+  "pe": 6.83,
+  "dy": 1.98,
+  "sector": "Textile"
+ },
+ "MAMUNAGRO": {
+  "pe": 12.67,
+  "dy": 6.58,
+  "sector": "SME"
+ },
+ "MARICO": {
+  "pe": 12.86,
+  "dy": 7.83,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "MASTERAGRO": {
+  "pe": 32.61,
+  "dy": 1.67,
+  "sector": "SME"
+ },
+ "MATINSPINN": {
+  "pe": 26.28,
+  "dy": 2.83,
+  "sector": "Textile"
+ },
+ "MBL1STMF": {
+  "pe": 19.52,
+  "dy": 5.18,
+  "sector": "Mutual Funds"
+ },
+ "MEGCONMILK": {
+  "pe": null,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "MEGHNACEM": {
+  "pe": null,
+  "dy": null,
+  "sector": "Cement"
+ },
+ "MEGHNAINS": {
+  "pe": 22.67,
+  "dy": 3.27,
+  "sector": "Insurance"
+ },
+ "MEGHNALIFE": {
+  "pe": null,
+  "dy": 3.05,
+  "sector": "Insurance"
+ },
+ "MEGHNAPET": {
+  "pe": null,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "MERCANBANK": {
+  "pe": 5.91,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "MERCINS": {
+  "pe": 25.94,
+  "dy": 2.34,
+  "sector": "Insurance"
+ },
+ "METROSPIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "MHSML": {
+  "pe": 23.89,
+  "dy": 1.74,
+  "sector": "Textile"
+ },
+ "MIDASFIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "MIDLANDBNK": {
+  "pe": 13.84,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "MIRACLEIND": {
+  "pe": null,
+  "dy": null,
+  "sector": "Miscellaneous"
+ },
+ "MIRAKHTER": {
+  "pe": 14.53,
+  "dy": 4.2,
+  "sector": "Engineering"
+ },
+ "MITHUNKNIT": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "MJLBD": {
+  "pe": 8.07,
+  "dy": 5.67,
+  "sector": "Fuel & Power"
+ },
+ "MKFOOTWEAR": {
+  "pe": 44.21,
+  "dy": 1.48,
+  "sector": "SME"
+ },
+ "MLDYEING": {
+  "pe": 560.0,
+  "dy": 0.45,
+  "sector": "Textile"
+ },
+ "MONNOAGML": {
+  "pe": 252.9,
+  "dy": 0.2,
+  "sector": "Engineering"
+ },
+ "MONNOCERA": {
+  "pe": 320.45,
+  "dy": 0.28,
+  "sector": "Ceramics Sector"
+ },
+ "MONNOFABR": {
+  "pe": 422.5,
+  "dy": 0.15,
+  "sector": "Textile"
+ },
+ "MONOSPOOL": {
+  "pe": 28.14,
+  "dy": null,
+  "sector": "Paper & Printing"
+ },
+ "MOSTFAMETL": {
+  "pe": 17.33,
+  "dy": 2.56,
+  "sector": "SME"
+ },
+ "MPETROLEUM": {
+  "pe": 3.54,
+  "dy": 9.19,
+  "sector": "Fuel & Power"
+ },
+ "MTB": {
+  "pe": 3.95,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "NAHEEACP": {
+  "pe": null,
+  "dy": 0.26,
+  "sector": "Engineering"
+ },
+ "NATLIFEINS": {
+  "pe": 24.65,
+  "dy": 4.06,
+  "sector": "Insurance"
+ },
+ "NAVANACNG": {
+  "pe": 182.0,
+  "dy": 5.49,
+  "sector": "Engineering"
+ },
+ "NAVANAPHAR": {
+  "pe": 13.88,
+  "dy": 2.22,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "NBL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "NCCBANK": {
+  "pe": 3.52,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "NCCBLMF1": {
+  "pe": 9.34,
+  "dy": 7.89,
+  "sector": "Mutual Funds"
+ },
+ "NEWLINE": {
+  "pe": 2.82,
+  "dy": 26.63,
+  "sector": "Textile"
+ },
+ "NFML": {
+  "pe": 480.0,
+  "dy": 0.07,
+  "sector": "Miscellaneous"
+ },
+ "NHFIL": {
+  "pe": 35.81,
+  "dy": 3.77,
+  "sector": "Financial Institutions"
+ },
+ "NIALCO": {
+  "pe": 8.93,
+  "dy": 4.63,
+  "sector": "Engineering"
+ },
+ "NITOLINS": {
+  "pe": 28.86,
+  "dy": 1.8,
+  "sector": "Insurance"
+ },
+ "NORTHERN": {
+  "pe": 8.08,
+  "dy": 0.55,
+  "sector": "Jute"
+ },
+ "NORTHRNINS": {
+  "pe": 20.06,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "NPOLYMER": {
+  "pe": 405.71,
+  "dy": 1.76,
+  "sector": "Engineering"
+ },
+ "NRBBANK": {
+  "pe": 58.18,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "NRBCBANK": {
+  "pe": 58.13,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "NTC": {
+  "pe": null,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "NTLTUBES": {
+  "pe": 35.23,
+  "dy": 0.17,
+  "sector": "Engineering"
+ },
+ "NURANI": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "OAL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "OIMEX": {
+  "pe": 20.0,
+  "dy": 1.92,
+  "sector": "Engineering"
+ },
+ "OLYMPIC": {
+  "pe": 13.41,
+  "dy": 2.22,
+  "sector": "Food & Allied"
+ },
+ "ONEBANKPLC": {
+  "pe": 24.29,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "ORIONINFU": {
+  "pe": 118.31,
+  "dy": 0.98,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ORIONPHARM": {
+  "pe": null,
+  "dy": null,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "ORYZAAGRO": {
+  "pe": 10.97,
+  "dy": 1.27,
+  "sector": "Miscellaneous"
+ },
+ "PADMALIFE": {
+  "pe": null,
+  "dy": 1.38,
+  "sector": "Insurance"
+ },
+ "PADMAOIL": {
+  "pe": 3.42,
+  "dy": 8.16,
+  "sector": "Fuel & Power"
+ },
+ "PARAMOUNT": {
+  "pe": 26.07,
+  "dy": 1.75,
+  "sector": "Insurance"
+ },
+ "PDL": {
+  "pe": 42.5,
+  "dy": 1.96,
+  "sector": "Textile"
+ },
+ "PENINSULA": {
+  "pe": 323.33,
+  "dy": 0.26,
+  "sector": "Travel & Leisure"
+ },
+ "PEOPLESINS": {
+  "pe": 14.44,
+  "dy": 1.74,
+  "sector": "Insurance"
+ },
+ "PF1STMF": {
+  "pe": 6.34,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "PHARMAID": {
+  "pe": 23.36,
+  "dy": 0.63,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "PHENIXINS": {
+  "pe": 21.78,
+  "dy": 2.73,
+  "sector": "Insurance"
+ },
+ "PHOENIXFIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "PHPMF1": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "PIONEERINS": {
+  "pe": 13.61,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "PLFSL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "POPULAR1MF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "POPULARLIF": {
+  "pe": 34.15,
+  "dy": 3.98,
+  "sector": "Insurance"
+ },
+ "POWERGRID": {
+  "pe": null,
+  "dy": null,
+  "sector": "Fuel & Power"
+ },
+ "PRAGATIINS": {
+  "pe": 13.15,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "PRAGATILIF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "PREMIERBAN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "PREMIERCEM": {
+  "pe": 27.75,
+  "dy": 2.79,
+  "sector": "Cement"
+ },
+ "PREMIERLEA": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "PRIME1ICBA": {
+  "pe": 5.3,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "PRIMEBANK": {
+  "pe": 3.7,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "PRIMEFIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "PRIMEINSUR": {
+  "pe": 21.31,
+  "dy": 2.37,
+  "sector": "Insurance"
+ },
+ "PRIMELIFE": {
+  "pe": null,
+  "dy": 0.07,
+  "sector": "Insurance"
+ },
+ "PRIMETEX": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "PROGRESLIF": {
+  "pe": null,
+  "dy": 0.72,
+  "sector": "Insurance"
+ },
+ "PROVATIINS": {
+  "pe": 32.2,
+  "dy": 2.15,
+  "sector": "Insurance"
+ },
+ "PTL": {
+  "pe": 11.42,
+  "dy": 1.62,
+  "sector": "Textile"
+ },
+ "PUBALIBANK": {
+  "pe": 5.12,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "PURABIGEN": {
+  "pe": 25.45,
+  "dy": 3.25,
+  "sector": "Insurance"
+ },
+ "QUASEMIND": {
+  "pe": 39.33,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "QUEENSOUTH": {
+  "pe": 67.5,
+  "dy": 0.37,
+  "sector": "Textile"
+ },
+ "RAHIMAFOOD": {
+  "pe": 126.43,
+  "dy": 0.28,
+  "sector": "Food & Allied"
+ },
+ "RAHIMTEXT": {
+  "pe": 131.71,
+  "dy": 0.59,
+  "sector": "Textile"
+ },
+ "RAKCERAMIC": {
+  "pe": null,
+  "dy": 3.68,
+  "sector": "Ceramics Sector"
+ },
+ "RANFOUNDRY": {
+  "pe": 37.9,
+  "dy": 1.57,
+  "sector": "Engineering"
+ },
+ "RDFOOD": {
+  "pe": 37.54,
+  "dy": 0.44,
+  "sector": "Food & Allied"
+ },
+ "RECKITTBEN": {
+  "pe": 18.58,
+  "dy": 5.39,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "REGENTTEX": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "RELIANCE1": {
+  "pe": 10.61,
+  "dy": 8.2,
+  "sector": "Mutual Funds"
+ },
+ "RELIANCINS": {
+  "pe": 10.23,
+  "dy": 3.48,
+  "sector": "Insurance"
+ },
+ "RENATA": {
+  "pe": 21.92,
+  "dy": 1.3,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "RENWICKJA": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "REPUBLIC": {
+  "pe": 19.89,
+  "dy": 2.74,
+  "sector": "Insurance"
+ },
+ "RINGSHINE": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "ROBI": {
+  "pe": 16.59,
+  "dy": 5.89,
+  "sector": "Telecommunication"
+ },
+ "RSRMSTEEL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "RUNNERAUTO": {
+  "pe": 55.67,
+  "dy": 2.0,
+  "sector": "Engineering"
+ },
+ "RUPALIBANK": {
+  "pe": 110.71,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "RUPALIINS": {
+  "pe": 27.94,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "RUPALILIFE": {
+  "pe": null,
+  "dy": 1.62,
+  "sector": "Insurance"
+ },
+ "SADHESIVE": {
+  "pe": 23.17,
+  "dy": null,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "SAFKOSPINN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "SAIFPOWER": {
+  "pe": 9.14,
+  "dy": 1.56,
+  "sector": "Services & Real Estate"
+ },
+ "SAIHAMCOT": {
+  "pe": 23.33,
+  "dy": 3.03,
+  "sector": "Textile"
+ },
+ "SAIHAMTEX": {
+  "pe": 90.68,
+  "dy": 1.12,
+  "sector": "Textile"
+ },
+ "SALAMCRST": {
+  "pe": 24.49,
+  "dy": 4.17,
+  "sector": "Engineering"
+ },
+ "SALVO": {
+  "pe": 49.48,
+  "dy": 0.87,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "SAMATALETH": {
+  "pe": null,
+  "dy": null,
+  "sector": "Tannery Industries"
+ },
+ "SAMORITA": {
+  "pe": 134.84,
+  "dy": 0.6,
+  "sector": "Services & Real Estate"
+ },
+ "SANDHANINS": {
+  "pe": 18.33,
+  "dy": 5.45,
+  "sector": "Insurance"
+ },
+ "SAPORTL": {
+  "pe": 21.75,
+  "dy": 2.9,
+  "sector": "Services & Real Estate"
+ },
+ "SBACBANK": {
+  "pe": 560.0,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "SEAPEARL": {
+  "pe": null,
+  "dy": 0.15,
+  "sector": "Travel & Leisure"
+ },
+ "SEMLFBSLGF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "SEMLIBBLSF": {
+  "pe": 15.92,
+  "dy": null,
+  "sector": "MutFund"
+ },
+ "SHAHJABANK": {
+  "pe": 5.23,
+  "dy": 7.51,
+  "sector": "Bank"
+ },
+ "SHARPIND": {
+  "pe": 118.18,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "SHASHADNIM": {
+  "pe": 16.69,
+  "dy": 1.91,
+  "sector": "Textile"
+ },
+ "SHEPHERD": {
+  "pe": 277.5,
+  "dy": 0.9,
+  "sector": "Textile"
+ },
+ "SHURWID": {
+  "pe": 3.26,
+  "dy": 22.22,
+  "sector": "Engineering"
+ },
+ "SHYAMPSUG": {
+  "pe": null,
+  "dy": null,
+  "sector": "Food & Allied"
+ },
+ "SICL": {
+  "pe": 26.17,
+  "dy": 1.49,
+  "sector": "Insurance"
+ },
+ "SILCOPHL": {
+  "pe": 37.32,
+  "dy": 0.72,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "SILVAPHL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "SIMTEX": {
+  "pe": 24.08,
+  "dy": 4.03,
+  "sector": "Textile"
+ },
+ "SINGERBD": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "SINOBANGLA": {
+  "pe": 41.97,
+  "dy": 1.88,
+  "sector": "Miscellaneous"
+ },
+ "SIPLC": {
+  "pe": 25.16,
+  "dy": 1.15,
+  "sector": "Insurance"
+ },
+ "SKTRIMS": {
+  "pe": 25.93,
+  "dy": 1.25,
+  "sector": "Miscellaneous"
+ },
+ "SONALIANSH": {
+  "pe": 22.18,
+  "dy": 0.77,
+  "sector": "Jute"
+ },
+ "SONALILIFE": {
+  "pe": 53.95,
+  "dy": 1.72,
+  "sector": "Insurance"
+ },
+ "SONALIPAPR": {
+  "pe": 29.01,
+  "dy": 1.92,
+  "sector": "Paper & Printing"
+ },
+ "SONARBAINS": {
+  "pe": 55.07,
+  "dy": null,
+  "sector": "Insurance"
+ },
+ "SONARGAON": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "SOUTHEASTB": {
+  "pe": 4.74,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "SPCERAMICS": {
+  "pe": 172.5,
+  "dy": 0.72,
+  "sector": "Ceramics Sector"
+ },
+ "SPCL": {
+  "pe": 25.45,
+  "dy": 3.11,
+  "sector": "Fuel & Power"
+ },
+ "SQUARETEXT": {
+  "pe": 7.73,
+  "dy": 5.71,
+  "sector": "Textile"
+ },
+ "SQURPHARMA": {
+  "pe": 8.13,
+  "dy": 5.46,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "SSSTEEL": {
+  "pe": 30.59,
+  "dy": 3.85,
+  "sector": "Engineering"
+ },
+ "STANCERAM": {
+  "pe": null,
+  "dy": null,
+  "sector": "Ceramics Sector"
+ },
+ "STANDARINS": {
+  "pe": 19.46,
+  "dy": 2.55,
+  "sector": "Insurance"
+ },
+ "STANDBANKL": {
+  "pe": 5.42,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "STYLECRAFT": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "SUMITPOWER": {
+  "pe": 43.95,
+  "dy": 6.29,
+  "sector": "Fuel & Power"
+ },
+ "SUNLIFEINS": {
+  "pe": null,
+  "dy": 0.02,
+  "sector": "Insurance"
+ },
+ "TAKAFULINS": {
+  "pe": 37.27,
+  "dy": 2.22,
+  "sector": "Insurance"
+ },
+ "TALLUSPIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "TAMIJTEX": {
+  "pe": 14.93,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "TECHNODRUG": {
+  "pe": 19.43,
+  "dy": 2.92,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "TILIL": {
+  "pe": 210.5,
+  "dy": 1.19,
+  "sector": "Insurance"
+ },
+ "TITASGAS": {
+  "pe": null,
+  "dy": 0.95,
+  "sector": "Fuel & Power"
+ },
+ "TOSRIFA": {
+  "pe": 24.27,
+  "dy": 2.2,
+  "sector": "Textile"
+ },
+ "TRUSTB1MF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "TRUSTBANK": {
+  "pe": 3.88,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "TUNGHAI": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "UCB": {
+  "pe": 59.33,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "UNILEVERCL": {
+  "pe": 41.21,
+  "dy": 2.47,
+  "sector": "Food & Allied"
+ },
+ "UNIONCAP": {
+  "pe": null,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "UNIONINS": {
+  "pe": 24.05,
+  "dy": 2.19,
+  "sector": "Insurance"
+ },
+ "UNIQUEHRL": {
+  "pe": 7.59,
+  "dy": 4.07,
+  "sector": "Travel & Leisure"
+ },
+ "UNITEDFIN": {
+  "pe": 15.28,
+  "dy": 6.17,
+  "sector": "Financial Institutions"
+ },
+ "UNITEDINS": {
+  "pe": 15.43,
+  "dy": 2.81,
+  "sector": "Insurance"
+ },
+ "UPGDCL": {
+  "pe": 5.46,
+  "dy": 5.76,
+  "sector": "Fuel & Power"
+ },
+ "USMANIAGL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Miscellaneous"
+ },
+ "UTTARABANK": {
+  "pe": 3.45,
+  "dy": null,
+  "sector": "Bank"
+ },
+ "UTTARAFIN": {
+  "pe": 1.14,
+  "dy": null,
+  "sector": "Financial Institutions"
+ },
+ "VAMLRBBF": {
+  "pe": null,
+  "dy": null,
+  "sector": "Mutual Funds"
+ },
+ "VFSTDL": {
+  "pe": 134.44,
+  "dy": 0.21,
+  "sector": "Textile"
+ },
+ "WALTONHIL": {
+  "pe": 9.74,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "WATACHEM": {
+  "pe": 189.19,
+  "dy": 0.71,
+  "sector": "Pharmaceuticals & Chemicals"
+ },
+ "WEBCOATS": {
+  "pe": 35.86,
+  "dy": 1.2,
+  "sector": "Paper & Printing"
+ },
+ "WMSHIPYARD": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "WONDERTOYS": {
+  "pe": 490.0,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "YPL": {
+  "pe": null,
+  "dy": null,
+  "sector": "Engineering"
+ },
+ "ZAHEENSPIN": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "ZAHINTEX": {
+  "pe": null,
+  "dy": null,
+  "sector": "Textile"
+ },
+ "ZEALBANGLA": {
+  "pe": null,
+  "dy": null,
+  "sector": "Food & Allied"
+ }
+}
