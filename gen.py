@@ -150,6 +150,11 @@ def main():
     def human(d):
         return _date.fromisoformat(d).strftime("%d %b %Y")
 
+    def dateline(d):
+        dt = _date.fromisoformat(d)
+        return "Prices to %s, %d %s %d." % (
+            dt.strftime("%A"), dt.day, dt.strftime("%B"), dt.year)
+
     footer = (
         "Real DSE data, %s to %s (%d trading days) \u00b7 %d listed symbols, "
         "%d with current signals, source: Dhaka Stock Exchange day-end archive"
@@ -160,7 +165,7 @@ def main():
     with open(os.path.join(HERE, "template.html")) as f:
         tpl = f.read()
     for ph in ("__DATES_JSON__", "__DATA_JSON__", "__FUND_JSON__",
-               "__SCORABLE_JSON__", "__FOOTER_LINE__"):
+               "__SCORABLE_JSON__", "__FOOTER_LINE__", "__DATELINE__"):
         if ph not in tpl:
             raise SystemExit("template placeholder missing: " + ph)
     html = tpl.replace("__DATES_JSON__",
@@ -172,6 +177,7 @@ def main():
     html = html.replace("__SCORABLE_JSON__",
                         json.dumps(scorable, separators=(",", ":")))
     html = html.replace("__FOOTER_LINE__", footer)
+    html = html.replace("__DATELINE__", dateline(dates[-1]))
     out = os.path.join(HERE, "index.html")
     with open(out, "w") as f:
         f.write(html)
